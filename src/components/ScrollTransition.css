@@ -1,0 +1,109 @@
+/* ===== SCROLL TRANSITION ===== */
+.scroll-transition {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    var(--espresso) 0%,
+    #2a1810 30%,
+    var(--cream) 100%
+  );
+  padding: 6rem 2rem;
+  position: relative;
+}
+
+.scroll-transition::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, var(--espresso), transparent);
+  z-index: 1;
+}
+
+.scroll-transition-inner {
+  text-align: center;
+  max-width: 700px;
+  will-change: transform, opacity;
+}
+
+.scroll-transition-content {
+  position: relative;
+  z-index: 2;
+}
+
+.scroll-transition-tag {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--caramel);
+  margin-bottom: 1.5rem;
+  padding: 0.4rem 1.25rem;
+  border: 1px solid rgba(198, 139, 89, 0.3);
+  border-radius: var(--radius-xl);
+}
+
+.scroll-transition-content h2 {
+  color: var(--cream-light);
+  margin-bottom: 1.25rem;
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+}
+
+.scroll-transition-content p {
+  color: rgba(245, 240, 232, 0.65);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+/* Stats */
+.scroll-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+.scroll-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.scroll-stat-number {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--caramel);
+  line-height: 1;
+}
+
+.scroll-stat-label {
+  font-size: 0.85rem;
+  color: rgba(245, 240, 232, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+}
+
+.scroll-stat-divider {
+  width: 1px;
+  height: 50px;
+  background: rgba(245, 240, 232, 0.15);
+}
+
+@media (max-width: 600px) {
+  .scroll-stats {
+    gap: 1.5rem;
+  }
+  .scroll-stat-number {
+    font-size: 2rem;
+  }
+}

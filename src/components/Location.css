@@ -1,0 +1,80 @@
+/* ===== LOCATION SECTION ===== */
+.location-section {
+  padding: 7rem 0;
+  background: var(--cream-light);
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: stretch;
+}
+
+/* Info card */
+.location-card {
+  background: var(--cream);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  border: 1px solid rgba(215, 196, 165, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: 100%;
+}
+
+.location-item {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.location-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sage-muted);
+  border-radius: 12px;
+  color: var(--sage);
+}
+
+.location-item h3 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--espresso);
+  margin-bottom: 0.25rem;
+}
+
+.location-item p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  opacity: 0.7;
+}
+
+/* Map */
+.location-map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 400px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(215, 196, 165, 0.2);
+}
+
+.location-map iframe {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .location-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .location-map {
+    min-height: 300px;
+  }
+}

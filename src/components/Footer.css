@@ -1,0 +1,137 @@
+/* ===== FOOTER ===== */
+.footer {
+  position: relative;
+  background: var(--espresso);
+  color: rgba(245, 240, 232, 0.7);
+  padding: 4rem 0 0;
+  overflow: hidden;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 3rem);
+}
+
+.footer-brand {
+  margin-bottom: 2.5rem;
+}
+
+.footer-logo {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--cream-light);
+  margin-bottom: 0.5rem;
+}
+
+.footer-logo span {
+  color: var(--caramel);
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  color: rgba(245, 240, 232, 0.5);
+}
+
+.footer-links {
+  display: flex;
+  gap: 4rem;
+  margin-bottom: 3rem;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-col h4 {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--caramel);
+  margin-bottom: 0.5rem;
+}
+
+.footer-col a {
+  font-size: 0.9rem;
+  color: rgba(245, 240, 232, 0.6);
+  transition: color var(--transition-fast);
+}
+
+.footer-col a:hover {
+  color: var(--caramel);
+}
+
+/* Bottom */
+.footer-divider {
+  height: 1px;
+  background: rgba(245, 240, 232, 0.08);
+  margin-bottom: 1.5rem;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+}
+
+.footer-bottom-content p {
+  font-size: 0.85rem;
+  color: rgba(245, 240, 232, 0.35);
+}
+
+.footer-tagline {
+  font-style: italic;
+}
+
+/* Decorative beans */
+.footer-bean {
+  position: absolute;
+  width: 30px;
+  height: 40px;
+  background: radial-gradient(ellipse, rgba(74, 44, 26, 0.4) 30%, transparent 100%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  opacity: 0.15;
+}
+
+.footer-bean--1 {
+  bottom: 30%;
+  right: 8%;
+  transform: rotate(30deg);
+  width: 25px;
+  height: 33px;
+}
+
+.footer-bean--2 {
+  top: 20%;
+  right: 15%;
+  transform: rotate(-45deg);
+  width: 20px;
+  height: 26px;
+}
+
+.footer-bean--3 {
+  bottom: 20%;
+  left: 5%;
+  transform: rotate(60deg);
+  width: 22px;
+  height: 29px;
+}
+
+@media (max-width: 600px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}
